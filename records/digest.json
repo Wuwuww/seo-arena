@@ -1,7 +1,7 @@
 {
-  "h1": "11月28日",
+  "h1": "11月29日",
   "year": "2026",
-  "fetched_at": "2026-11-28 16:41",
+  "fetched_at": "2026-11-29 16:20",
   "sections": [
     {
       "id": "papers",
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
           "detail": "",
           "bits": [
-            "654 次点赞",
-            "382,546 次下载"
+            "756 次点赞",
+            "473,980 次下载"
           ]
         },
         {
@@ -89,8 +89,8 @@
           "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
           "detail": "",
           "bits": [
-            "297 次点赞",
-            "24,931 次下载"
+            "374 次点赞",
+            "97,896 次下载"
           ]
         },
         {
@@ -98,8 +98,8 @@
           "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
           "detail": "",
           "bits": [
-            "394 次点赞",
-            "2,609 次下载"
+            "433 次点赞",
+            "3,585 次下载"
           ]
         },
         {
@@ -107,8 +107,8 @@
           "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
           "detail": "",
           "bits": [
-            "345 次点赞",
-            "21,019 次下载"
+            "381 次点赞",
+            "22,971 次下载"
           ]
         },
         {
@@ -116,17 +116,17 @@
           "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
           "detail": "",
           "bits": [
-            "120 次点赞",
-            "287 次下载"
+            "146 次点赞",
+            "644 次下载"
           ]
         },
         {
-          "title": "ai-sage/GigaChat4-37B-A4B",
-          "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
+          "title": "KRAFTON/Raon-1-mini",
+          "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
           "detail": "",
           "bits": [
-            "101 次点赞",
-            "348 次下载"
+            "232 次点赞",
+            "1,951 次下载"
           ]
         }
       ]
