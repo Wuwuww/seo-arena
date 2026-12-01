@@ -1,7 +1,7 @@
 {
-  "h1": "11月30日",
+  "h1": "12月2日",
   "year": "2026",
-  "fetched_at": "2026-11-30 17:29",
+  "fetched_at": "2026-12-02 01:02",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-          "url": "https://arxiv.org/abs/2611.37957v1",
-          "detail": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or…",
+          "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+          "url": "https://arxiv.org/abs/2611.41910v1",
+          "detail": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-…",
           "bits": [
             "cs.AI",
-            "2026-11-27",
-            "Sohee Yang 等"
+            "2026-11-30",
+            "Chenchen Jing 等"
           ]
         },
         {
-          "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-          "url": "https://arxiv.org/abs/2611.37955v1",
-          "detail": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unc…",
-          "bits": [
-            "cs.AI",
-            "2026-11-27",
-            "Anqi Li 等"
-          ]
-        },
-        {
-          "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-          "url": "https://arxiv.org/abs/2611.37953v1",
-          "detail": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision su…",
-          "bits": [
-            "stat.ML",
-            "2026-11-27",
-            "Manush Sanchela 等"
-          ]
-        },
-        {
-          "title": "Native Position Reindexing for Sparse Attention",
-          "url": "https://arxiv.org/abs/2611.37952v1",
-          "detail": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds t…",
-          "bits": [
-            "cs.AI",
-            "2026-11-27",
-            "Lei Zhu 等"
-          ]
-        },
-        {
-          "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-          "url": "https://arxiv.org/abs/2611.37948v1",
-          "detail": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorpora…",
+          "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+          "url": "https://arxiv.org/abs/2611.41908v1",
+          "detail": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after act…",
           "bits": [
             "cs.RO",
-            "2026-11-27",
-            "Yaobo Liang 等"
+            "2026-11-30",
+            "Xueyi Liu 等"
           ]
         },
         {
-          "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-          "url": "https://arxiv.org/abs/2611.37942v1",
-          "detail": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost,…",
+          "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+          "url": "https://arxiv.org/abs/2611.41906v1",
+          "detail": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic…",
           "bits": [
             "cs.LG",
-            "2026-11-27",
-            "Stephen Chung 等"
+            "2026-11-30",
+            "Hongyi Tao 等"
+          ]
+        },
+        {
+          "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+          "url": "https://arxiv.org/abs/2611.41901v1",
+          "detail": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents…",
+          "bits": [
+            "cs.AI",
+            "2026-11-30",
+            "Zisu Huang 等"
+          ]
+        },
+        {
+          "title": "The Emergence of Action Spaces in Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2611.41888v1",
+          "detail": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpo…",
+          "bits": [
+            "cs.LG",
+            "2026-11-30",
+            "Dengzhe Hou 等"
+          ]
+        },
+        {
+          "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+          "url": "https://arxiv.org/abs/2611.41884v1",
+          "detail": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiM…",
+          "bits": [
+            "cs.CL",
+            "2026-11-30",
+            "Nasma Chaoui 等"
           ]
         }
       ]
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
           "detail": "",
           "bits": [
-            "902 次点赞",
-            "554,366 次下载"
+            "1,069 次点赞",
+            "793,413 次下载"
           ]
         },
         {
@@ -89,26 +89,8 @@
           "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
           "detail": "",
           "bits": [
-            "434 次点赞",
-            "139,677 次下载"
-          ]
-        },
-        {
-          "title": "baidu/ERNIE-5.5-Flash-Preview",
-          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-          "detail": "",
-          "bits": [
-            "478 次点赞",
-            "4,711 次下载"
-          ]
-        },
-        {
-          "title": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-          "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
-          "detail": "",
-          "bits": [
-            "425 次点赞",
-            "25,915 次下载"
+            "504 次点赞",
+            "201,798 次下载"
           ]
         },
         {
@@ -116,17 +98,35 @@
           "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
           "detail": "",
           "bits": [
-            "261 次点赞",
-            "2,243 次下载"
+            "290 次点赞",
+            "3,077 次下载"
           ]
         },
         {
-          "title": "Aleph-Alpha/Kolibri-1.1",
-          "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1",
+          "title": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
           "detail": "",
           "bits": [
-            "255 次点赞",
-            "2,357 次下载"
+            "472 次点赞",
+            "30,850 次下载"
+          ]
+        },
+        {
+          "title": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+          "detail": "",
+          "bits": [
+            "273 次点赞",
+            "77,037 次下载"
+          ]
+        },
+        {
+          "title": "baidu/ERNIE-5.5-Flash-Preview",
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+          "detail": "",
+          "bits": [
+            "513 次点赞",
+            "7,295 次下载"
           ]
         }
       ]
