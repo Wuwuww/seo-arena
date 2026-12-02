@@ -1,7 +1,7 @@
 {
-  "h1": "12月2日",
+  "h1": "12月3日",
   "year": "2026",
-  "fetched_at": "2026-12-02 01:02",
+  "fetched_at": "2026-12-03 06:25",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-          "url": "https://arxiv.org/abs/2611.41910v1",
-          "detail": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-…",
+          "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+          "url": "https://arxiv.org/abs/2612.02456v1",
+          "detail": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations comb…",
           "bits": [
             "cs.AI",
-            "2026-11-30",
-            "Chenchen Jing 等"
+            "2026-12-01",
+            "John Lau 等"
           ]
         },
         {
-          "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-          "url": "https://arxiv.org/abs/2611.41908v1",
-          "detail": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after act…",
+          "title": "WASD: Writing Agents Steer Dreams",
+          "url": "https://arxiv.org/abs/2612.02446v1",
+          "detail": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rat…",
           "bits": [
             "cs.RO",
-            "2026-11-30",
-            "Xueyi Liu 等"
+            "2026-12-01",
+            "Xi Lin 等"
           ]
         },
         {
-          "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-          "url": "https://arxiv.org/abs/2611.41906v1",
-          "detail": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic…",
+          "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+          "url": "https://arxiv.org/abs/2612.02447v1",
+          "detail": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn…",
           "bits": [
-            "cs.LG",
-            "2026-11-30",
-            "Hongyi Tao 等"
+            "cs.CV",
+            "2026-12-01",
+            "Minkyeong Jeon 等"
           ]
         },
         {
-          "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-          "url": "https://arxiv.org/abs/2611.41901v1",
-          "detail": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents…",
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+          "url": "https://arxiv.org/abs/2612.02442v1",
+          "detail": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now c…",
           "bits": [
             "cs.AI",
-            "2026-11-30",
-            "Zisu Huang 等"
+            "2026-12-01",
+            "Zezi Zeng 等"
           ]
         },
         {
-          "title": "The Emergence of Action Spaces in Reinforcement Learning",
-          "url": "https://arxiv.org/abs/2611.41888v1",
-          "detail": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpo…",
+          "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+          "url": "https://arxiv.org/abs/2612.02437v1",
+          "detail": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decis…",
           "bits": [
-            "cs.LG",
-            "2026-11-30",
-            "Dengzhe Hou 等"
+            "cs.AI",
+            "2026-12-01",
+            "Caroline Choi 等"
           ]
         },
         {
-          "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
-          "url": "https://arxiv.org/abs/2611.41884v1",
-          "detail": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiM…",
+          "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+          "url": "https://arxiv.org/abs/2612.02436v1",
+          "detail": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressin…",
           "bits": [
             "cs.CL",
-            "2026-11-30",
-            "Nasma Chaoui 等"
+            "2026-12-01",
+            "Luis Leal"
           ]
         }
       ]
@@ -76,12 +76,21 @@
       "note": "Hugging Face 上文本生成模型的趋势列表。",
       "items": [
         {
+          "title": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "detail": "",
+          "bits": [
+            "1,561 次点赞",
+            "3,035 次下载"
+          ]
+        },
+        {
           "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
           "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
           "detail": "",
           "bits": [
-            "1,069 次点赞",
-            "793,413 次下载"
+            "1,072 次点赞",
+            "881,090 次下载"
           ]
         },
         {
@@ -89,44 +98,35 @@
           "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
           "detail": "",
           "bits": [
-            "504 次点赞",
-            "201,798 次下载"
+            "457 次点赞",
+            "230,289 次下载"
           ]
         },
         {
-          "title": "KRAFTON/Raon-1-mini",
-          "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+          "title": "google/cellgemma-e4b",
+          "url": "https://huggingface.co/google/cellgemma-e4b",
           "detail": "",
           "bits": [
-            "290 次点赞",
-            "3,077 次下载"
+            "313 次点赞",
+            "1,544 次下载"
           ]
         },
         {
-          "title": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-          "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
+          "title": "ai-sage/GigaChat4-708B-A41B",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
           "detail": "",
           "bits": [
-            "472 次点赞",
-            "30,850 次下载"
+            "168 次点赞",
+            "1,951 次下载"
           ]
         },
         {
-          "title": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-          "url": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+          "title": "ai-sage/GigaChat4-37B-A4B-GGUF",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF",
           "detail": "",
           "bits": [
-            "273 次点赞",
-            "77,037 次下载"
-          ]
-        },
-        {
-          "title": "baidu/ERNIE-5.5-Flash-Preview",
-          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-          "detail": "",
-          "bits": [
-            "513 次点赞",
-            "7,295 次下载"
+            "155 次点赞",
+            "68,926 次下载"
           ]
         }
       ]
