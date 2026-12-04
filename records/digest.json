@@ -1,7 +1,7 @@
 {
-  "h1": "12月3日",
+  "h1": "12月4日",
   "year": "2026",
-  "fetched_at": "2026-12-03 06:25",
+  "fetched_at": "2026-12-04 09:46",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-          "url": "https://arxiv.org/abs/2612.02456v1",
-          "detail": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations comb…",
+          "title": "Grounded Policy Learning for Computer Use Agents",
+          "url": "https://arxiv.org/abs/2612.04357v1",
+          "detail": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizo…",
           "bits": [
             "cs.AI",
-            "2026-12-01",
-            "John Lau 等"
+            "2026-12-02",
+            "Hyunseo Yang 等"
           ]
         },
         {
-          "title": "WASD: Writing Agents Steer Dreams",
-          "url": "https://arxiv.org/abs/2612.02446v1",
-          "detail": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rat…",
+          "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+          "url": "https://arxiv.org/abs/2612.04353v1",
+          "detail": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks contin…",
           "bits": [
-            "cs.RO",
-            "2026-12-01",
-            "Xi Lin 等"
+            "cs.LG",
+            "2026-12-02",
+            "Hongbo Chen 等"
           ]
         },
         {
-          "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-          "url": "https://arxiv.org/abs/2612.02447v1",
-          "detail": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn…",
+          "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+          "url": "https://arxiv.org/abs/2612.04348v1",
+          "detail": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already avail…",
+          "bits": [
+            "cs.LG",
+            "2026-12-02",
+            "Adolfo Gonzalez 等"
+          ]
+        },
+        {
+          "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+          "url": "https://arxiv.org/abs/2612.04338v1",
+          "detail": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, sugges…",
           "bits": [
             "cs.CV",
-            "2026-12-01",
-            "Minkyeong Jeon 等"
+            "2026-12-02",
+            "Shwetha Ram 等"
           ]
         },
         {
-          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-          "url": "https://arxiv.org/abs/2612.02442v1",
-          "detail": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now c…",
+          "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+          "url": "https://arxiv.org/abs/2612.04336v1",
+          "detail": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routin…",
           "bits": [
             "cs.AI",
-            "2026-12-01",
-            "Zezi Zeng 等"
+            "2026-12-02",
+            "Sounak Banerjee 等"
           ]
         },
         {
-          "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
-          "url": "https://arxiv.org/abs/2612.02437v1",
-          "detail": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decis…",
+          "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+          "url": "https://arxiv.org/abs/2612.04328v1",
+          "detail": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point t…",
           "bits": [
-            "cs.AI",
-            "2026-12-01",
-            "Caroline Choi 等"
-          ]
-        },
-        {
-          "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
-          "url": "https://arxiv.org/abs/2612.02436v1",
-          "detail": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressin…",
-          "bits": [
-            "cs.CL",
-            "2026-12-01",
-            "Luis Leal"
+            "cs.CV",
+            "2026-12-02",
+            "Suyu Ye 等"
           ]
         }
       ]
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
           "detail": "",
           "bits": [
-            "1,561 次点赞",
-            "3,035 次下载"
+            "2,025 次点赞",
+            "10,312 次下载"
           ]
         },
         {
@@ -89,8 +89,8 @@
           "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
           "detail": "",
           "bits": [
-            "1,072 次点赞",
-            "881,090 次下载"
+            "1,172 次点赞",
+            "962,541 次下载"
           ]
         },
         {
@@ -98,8 +98,8 @@
           "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
           "detail": "",
           "bits": [
-            "457 次点赞",
-            "230,289 次下载"
+            "508 次点赞",
+            "261,617 次下载"
           ]
         },
         {
@@ -107,26 +107,26 @@
           "url": "https://huggingface.co/google/cellgemma-e4b",
           "detail": "",
           "bits": [
-            "313 次点赞",
-            "1,544 次下载"
+            "424 次点赞",
+            "6,108 次下载"
           ]
         },
         {
-          "title": "ai-sage/GigaChat4-708B-A41B",
-          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+          "title": "openbmb/MiniCPM5-15B-A2.5B",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
           "detail": "",
           "bits": [
-            "168 次点赞",
-            "1,951 次下载"
+            "300 次点赞",
+            "15 次下载"
           ]
         },
         {
-          "title": "ai-sage/GigaChat4-37B-A4B-GGUF",
-          "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF",
+          "title": "OpenUncensored/Ergo-Uncensored",
+          "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
           "detail": "",
           "bits": [
-            "155 次点赞",
-            "68,926 次下载"
+            "237 次点赞",
+            "1,637 次下载"
           ]
         }
       ]
