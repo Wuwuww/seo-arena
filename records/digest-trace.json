@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05 16:48",
+  "fetched_at": "2026-12-06 16:34",
   "steps": [
     {
       "tool": "fetch_papers",
@@ -26,7 +26,7 @@
     },
     {
       "tool": "compose",
-      "h1": "12月5日"
+      "h1": "12月6日"
     },
     {
       "tool": "audit",

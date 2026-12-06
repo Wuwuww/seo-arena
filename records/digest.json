@@ -1,7 +1,7 @@
 {
-  "h1": "12月5日",
+  "h1": "12月6日",
   "year": "2026",
-  "fetched_at": "2026-12-05 16:48",
+  "fetched_at": "2026-12-06 16:34",
   "sections": [
     {
       "id": "papers",
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
           "detail": "",
           "bits": [
-            "2,278 次点赞",
-            "17,772 次下载"
+            "2,413 次点赞",
+            "20,274 次下载"
           ]
         },
         {
@@ -89,8 +89,8 @@
           "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
           "detail": "",
           "bits": [
-            "1,249 次点赞",
-            "1,053,547 次下载"
+            "1,309 次点赞",
+            "1,100,607 次下载"
           ]
         },
         {
@@ -98,8 +98,8 @@
           "url": "https://huggingface.co/google/cellgemma-e4b",
           "detail": "",
           "bits": [
-            "529 次点赞",
-            "11,348 次下载"
+            "601 次点赞",
+            "12,619 次下载"
           ]
         },
         {
@@ -107,8 +107,8 @@
           "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
           "detail": "",
           "bits": [
-            "678 次点赞",
-            "3,773 次下载"
+            "832 次点赞",
+            "6,248 次下载"
           ]
         },
         {
@@ -116,17 +116,17 @@
           "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
           "detail": "",
           "bits": [
-            "326 次点赞",
-            "81,066 次下载"
+            "462 次点赞",
+            "188,804 次下载"
           ]
         },
         {
-          "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-          "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+          "title": "strata-engine/Qwen4-35B-A3B-Strata",
+          "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
           "detail": "",
           "bits": [
-            "572 次点赞",
-            "303,708 次下载"
+            "234 次点赞",
+            "273,879 次下载"
           ]
         }
       ]
