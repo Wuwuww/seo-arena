@@ -1,7 +1,7 @@
 {
-  "h1": "12月7日",
+  "h1": "12月8日",
   "year": "2026",
-  "fetched_at": "2026-12-07 17:28",
+  "fetched_at": "2026-12-08 19:39",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-          "url": "https://arxiv.org/abs/2612.07980v1",
-          "detail": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) tra…",
-          "bits": [
-            "cs.RO",
-            "2026-12-04",
-            "Jaden Park 等"
-          ]
-        },
-        {
-          "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-          "url": "https://arxiv.org/abs/2612.07943v1",
-          "detail": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular f…",
-          "bits": [
-            "cs.CR",
-            "2026-12-04",
-            "Raphaël Couronné 等"
-          ]
-        },
-        {
-          "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-          "url": "https://arxiv.org/abs/2612.07941v1",
-          "detail": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partia…",
+          "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+          "url": "https://arxiv.org/abs/2612.11716v1",
+          "detail": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely.…",
           "bits": [
             "cs.CV",
-            "2026-12-04",
-            "Dongwon Kim 等"
+            "2026-12-07",
+            "Ananta R. Bhattarai 等"
           ]
         },
         {
-          "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-          "url": "https://arxiv.org/abs/2612.07926v1",
-          "detail": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserv…",
+          "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+          "url": "https://arxiv.org/abs/2612.11717v1",
+          "detail": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from fr…",
+          "bits": [
+            "cs.CV",
+            "2026-12-07",
+            "Yujie Guo 等"
+          ]
+        },
+        {
+          "title": "Action Decision Models for Computer Use",
+          "url": "https://arxiv.org/abs/2612.11711v1",
+          "detail": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences r…",
           "bits": [
             "cs.AI",
-            "2026-12-04",
-            "Xinyu Guo 等"
+            "2026-12-07",
+            "Zixian Ma 等"
           ]
         },
         {
-          "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
-          "url": "https://arxiv.org/abs/2612.07921v1",
-          "detail": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained…",
+          "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+          "url": "https://arxiv.org/abs/2612.11710v1",
+          "detail": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeo…",
           "bits": [
-            "cs.CL",
-            "2026-12-04",
-            "Amartya Hatua"
+            "cs.CV",
+            "2026-12-07",
+            "Shantanu Jaiswal 等"
           ]
         },
         {
-          "title": "AI Agents Can Self-Govern",
-          "url": "https://arxiv.org/abs/2612.07908v1",
-          "detail": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can als…",
+          "title": "Data-Aware Inductive Miner (Extended Version)",
+          "url": "https://arxiv.org/abs/2612.11704v1",
+          "detail": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process manage…",
           "bits": [
             "cs.AI",
-            "2026-12-04",
-            "Davide Paglieri 等"
+            "2026-12-07",
+            "Margarida Ferreira 等"
+          ]
+        },
+        {
+          "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+          "url": "https://arxiv.org/abs/2612.11691v1",
+          "detail": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A…",
+          "bits": [
+            "cs.LG",
+            "2026-12-07",
+            "Liang Yue 等"
           ]
         }
       ]
@@ -80,17 +80,8 @@
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
           "detail": "",
           "bits": [
-            "2,581 次点赞",
-            "22,534 次下载"
-          ]
-        },
-        {
-          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "detail": "",
-          "bits": [
-            "680 次点赞",
-            "0 次下载"
+            "2,664 次点赞",
+            "27,306 次下载"
           ]
         },
         {
@@ -98,17 +89,8 @@
           "url": "https://huggingface.co/google/cellgemma-e4b",
           "detail": "",
           "bits": [
-            "673 次点赞",
-            "14,517 次下载"
-          ]
-        },
-        {
-          "title": "strata-engine/Qwen4-35B-A3B-Strata",
-          "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-          "detail": "",
-          "bits": [
-            "376 次点赞",
-            "593,545 次下载"
+            "697 次点赞",
+            "16,530 次下载"
           ]
         },
         {
@@ -116,8 +98,8 @@
           "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
           "detail": "",
           "bits": [
-            "930 次点赞",
-            "11,332 次下载"
+            "979 次点赞",
+            "16,940 次下载"
           ]
         },
         {
@@ -125,8 +107,26 @@
           "url": "https://huggingface.co/black-forest-labs/flung-8b",
           "detail": "",
           "bits": [
-            "307 次点赞",
-            "1,456 次下载"
+            "329 次点赞",
+            "2,217 次下载"
+          ]
+        },
+        {
+          "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+          "detail": "",
+          "bits": [
+            "880 次点赞",
+            "260,664 次下载"
+          ]
+        },
+        {
+          "title": "strata-engine/Qwen4-35B-A3B-Strata",
+          "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+          "detail": "",
+          "bits": [
+            "554 次点赞",
+            "831,680 次下载"
           ]
         }
       ]
