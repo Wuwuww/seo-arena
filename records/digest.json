@@ -1,7 +1,7 @@
 {
-  "h1": "12月8日",
+  "h1": "12月9日",
   "year": "2026",
-  "fetched_at": "2026-12-08 19:39",
+  "fetched_at": "2026-12-09 20:21",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-          "url": "https://arxiv.org/abs/2612.11716v1",
-          "detail": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely.…",
+          "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+          "url": "https://arxiv.org/abs/2612.13684v1",
+          "detail": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction mo…",
           "bits": [
-            "cs.CV",
-            "2026-12-07",
-            "Ananta R. Bhattarai 等"
+            "cs.CL",
+            "2026-12-08",
+            "Jiaqi Li 等"
           ]
         },
         {
-          "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-          "url": "https://arxiv.org/abs/2612.11717v1",
-          "detail": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from fr…",
+          "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+          "url": "https://arxiv.org/abs/2612.13678v1",
+          "detail": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. D…",
           "bits": [
             "cs.CV",
-            "2026-12-07",
-            "Yujie Guo 等"
+            "2026-12-08",
+            "Niladri Shekhar Dutt 等"
           ]
         },
         {
-          "title": "Action Decision Models for Computer Use",
-          "url": "https://arxiv.org/abs/2612.11711v1",
-          "detail": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences r…",
+          "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+          "url": "https://arxiv.org/abs/2612.13675v1",
+          "detail": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become…",
           "bits": [
             "cs.AI",
-            "2026-12-07",
-            "Zixian Ma 等"
+            "2026-12-08",
+            "Yaoyin Zhang 等"
           ]
         },
         {
-          "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-          "url": "https://arxiv.org/abs/2612.11710v1",
-          "detail": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeo…",
-          "bits": [
-            "cs.CV",
-            "2026-12-07",
-            "Shantanu Jaiswal 等"
-          ]
-        },
-        {
-          "title": "Data-Aware Inductive Miner (Extended Version)",
-          "url": "https://arxiv.org/abs/2612.11704v1",
-          "detail": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process manage…",
-          "bits": [
-            "cs.AI",
-            "2026-12-07",
-            "Margarida Ferreira 等"
-          ]
-        },
-        {
-          "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-          "url": "https://arxiv.org/abs/2612.11691v1",
-          "detail": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A…",
+          "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+          "url": "https://arxiv.org/abs/2612.13673v1",
+          "detail": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system…",
           "bits": [
             "cs.LG",
-            "2026-12-07",
-            "Liang Yue 等"
+            "2026-12-08",
+            "Laurentiu-Georgian Vasilescu 等"
+          ]
+        },
+        {
+          "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+          "url": "https://arxiv.org/abs/2612.13667v1",
+          "detail": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hi…",
+          "bits": [
+            "cs.LG",
+            "2026-12-08",
+            "Mina Mikhael"
+          ]
+        },
+        {
+          "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+          "url": "https://arxiv.org/abs/2612.13658v1",
+          "detail": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital f…",
+          "bits": [
+            "q-bio.NC",
+            "2026-12-08",
+            "Stephen Kiilu 等"
           ]
         }
       ]
@@ -80,17 +80,8 @@
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
           "detail": "",
           "bits": [
-            "2,664 次点赞",
-            "27,306 次下载"
-          ]
-        },
-        {
-          "title": "google/cellgemma-e4b",
-          "url": "https://huggingface.co/google/cellgemma-e4b",
-          "detail": "",
-          "bits": [
-            "697 次点赞",
-            "16,530 次下载"
+            "2,802 次点赞",
+            "35,188 次下载"
           ]
         },
         {
@@ -98,8 +89,8 @@
           "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
           "detail": "",
           "bits": [
-            "979 次点赞",
-            "16,940 次下载"
+            "1,100 次点赞",
+            "28,078 次下载"
           ]
         },
         {
@@ -107,8 +98,8 @@
           "url": "https://huggingface.co/black-forest-labs/flung-8b",
           "detail": "",
           "bits": [
-            "329 次点赞",
-            "2,217 次下载"
+            "427 次点赞",
+            "3,656 次下载"
           ]
         },
         {
@@ -116,8 +107,8 @@
           "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
           "detail": "",
           "bits": [
-            "880 次点赞",
-            "260,664 次下载"
+            "1,069 次点赞",
+            "298,712 次下载"
           ]
         },
         {
@@ -125,8 +116,17 @@
           "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
           "detail": "",
           "bits": [
-            "554 次点赞",
-            "831,680 次下载"
+            "666 次点赞",
+            "1,178,393 次下载"
+          ]
+        },
+        {
+          "title": "google/cellgemma-e4b",
+          "url": "https://huggingface.co/google/cellgemma-e4b",
+          "detail": "",
+          "bits": [
+            "773 次点赞",
+            "20,024 次下载"
           ]
         }
       ]
