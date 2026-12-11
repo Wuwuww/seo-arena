@@ -1,7 +1,7 @@
 {
-  "h1": "12月10日",
+  "h1": "12月12日",
   "year": "2026",
-  "fetched_at": "2026-12-10 23:04",
+  "fetched_at": "2026-12-12 00:06",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-          "url": "https://arxiv.org/abs/2612.15491v1",
-          "detail": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained atte…",
-          "bits": [
-            "cs.LG",
-            "2026-12-09",
-            "Yunjae Won 等"
-          ]
-        },
-        {
-          "title": "On the science of autonomous research and discovery I",
-          "url": "https://arxiv.org/abs/2612.15488v1",
-          "detail": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimizatio…",
-          "bits": [
-            "cs.AI",
-            "2026-12-09",
-            "Tianze Jiang 等"
-          ]
-        },
-        {
-          "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-          "url": "https://arxiv.org/abs/2612.15487v1",
-          "detail": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconst…",
+          "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+          "url": "https://arxiv.org/abs/2612.17347v1",
+          "detail": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep re…",
           "bits": [
             "cs.CV",
-            "2026-12-09",
-            "Congrong Xu 等"
+            "2026-12-10",
+            "Kartik Narayan 等"
           ]
         },
         {
-          "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
-          "url": "https://arxiv.org/abs/2612.15475v1",
-          "detail": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model…",
+          "title": "Agentic Video Motion Editing with Point Tracks",
+          "url": "https://arxiv.org/abs/2612.17336v1",
+          "detail": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edit…",
+          "bits": [
+            "cs.CV",
+            "2026-12-10",
+            "Cheng-De Fan 等"
+          ]
+        },
+        {
+          "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+          "url": "https://arxiv.org/abs/2612.17333v1",
+          "detail": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. H…",
           "bits": [
             "cs.AI",
-            "2026-12-09",
-            "Nidhal Jegham 等"
+            "2026-12-10",
+            "Jiacheng Zhu 等"
           ]
         },
         {
-          "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-          "url": "https://arxiv.org/abs/2612.15466v1",
-          "detail": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly…",
+          "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+          "url": "https://arxiv.org/abs/2612.17326v1",
+          "detail": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultim…",
           "bits": [
-            "cs.AI",
-            "2026-12-09",
-            "Hongzhou Lin 等"
+            "cs.HC",
+            "2026-12-10",
+            "Nataliya Kosmyna 等"
           ]
         },
         {
-          "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
-          "url": "https://arxiv.org/abs/2612.15448v1",
-          "detail": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers…",
+          "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+          "url": "https://arxiv.org/abs/2612.17324v1",
+          "detail": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 on…",
           "bits": [
-            "cs.LG",
-            "2026-12-09",
-            "Weibo Gao 等"
+            "cs.RO",
+            "2026-12-10",
+            "Jieneng Chen 等"
+          ]
+        },
+        {
+          "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+          "url": "https://arxiv.org/abs/2612.17322v1",
+          "detail": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport package…",
+          "bits": [
+            "cs.RO",
+            "2026-12-10",
+            "Yulun Zhang 等"
           ]
         }
       ]
@@ -76,30 +76,21 @@
       "note": "Hugging Face 上文本生成模型的趋势列表。",
       "items": [
         {
-          "title": "Amazon-FMR/Ergo",
-          "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "detail": "",
-          "bits": [
-            "2,915 次点赞",
-            "39,690 次下载"
-          ]
-        },
-        {
-          "title": "openbmb/MiniCPM5-15B-A2.5B",
-          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-          "detail": "",
-          "bits": [
-            "1,200 次点赞",
-            "33,718 次下载"
-          ]
-        },
-        {
           "title": "Nanbeige/Nanbeige4.3-3B",
           "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
           "detail": "",
           "bits": [
-            "556 次点赞",
-            "2,847 次下载"
+            "690 次点赞",
+            "5,992 次下载"
+          ]
+        },
+        {
+          "title": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "detail": "",
+          "bits": [
+            "3,012 次点赞",
+            "43,114 次下载"
           ]
         },
         {
@@ -107,8 +98,8 @@
           "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
           "detail": "",
           "bits": [
-            "796 次点赞",
-            "1,325,352 次下载"
+            "871 次点赞",
+            "1,458,348 次下载"
           ]
         },
         {
@@ -116,8 +107,8 @@
           "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
           "detail": "",
           "bits": [
-            "1,280 次点赞",
-            "325,826 次下载"
+            "1,435 次点赞",
+            "349,429 次下载"
           ]
         },
         {
@@ -125,8 +116,17 @@
           "url": "https://huggingface.co/black-forest-labs/flung-8b",
           "detail": "",
           "bits": [
-            "520 次点赞",
-            "4,336 次下载"
+            "558 次点赞",
+            "4,878 次下载"
+          ]
+        },
+        {
+          "title": "openbmb/MiniCPM5-15B-A2.5B",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "detail": "",
+          "bits": [
+            "1,238 次点赞",
+            "35,308 次下载"
           ]
         }
       ]
