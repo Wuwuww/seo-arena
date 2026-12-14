@@ -1,7 +1,7 @@
 {
-  "h1": "12月12日",
+  "h1": "12月14日",
   "year": "2026",
-  "fetched_at": "2026-12-12 23:22",
+  "fetched_at": "2026-12-14 23:17",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-          "url": "https://arxiv.org/abs/2612.17347v1",
-          "detail": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep re…",
+          "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+          "url": "https://arxiv.org/abs/2612.19037v1",
+          "detail": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual ar…",
           "bits": [
             "cs.CV",
-            "2026-12-10",
-            "Kartik Narayan 等"
+            "2026-12-11",
+            "Qinpei Luo 等"
           ]
         },
         {
-          "title": "Agentic Video Motion Editing with Point Tracks",
-          "url": "https://arxiv.org/abs/2612.17336v1",
-          "detail": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edit…",
-          "bits": [
-            "cs.CV",
-            "2026-12-10",
-            "Cheng-De Fan 等"
-          ]
-        },
-        {
-          "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-          "url": "https://arxiv.org/abs/2612.17333v1",
-          "detail": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. H…",
-          "bits": [
-            "cs.AI",
-            "2026-12-10",
-            "Jiacheng Zhu 等"
-          ]
-        },
-        {
-          "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-          "url": "https://arxiv.org/abs/2612.17326v1",
-          "detail": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultim…",
-          "bits": [
-            "cs.HC",
-            "2026-12-10",
-            "Nataliya Kosmyna 等"
-          ]
-        },
-        {
-          "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-          "url": "https://arxiv.org/abs/2612.17324v1",
-          "detail": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 on…",
+          "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+          "url": "https://arxiv.org/abs/2612.19034v1",
+          "detail": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agent…",
           "bits": [
             "cs.RO",
-            "2026-12-10",
-            "Jieneng Chen 等"
+            "2026-12-11",
+            "Sara Pieri 等"
           ]
         },
         {
-          "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-          "url": "https://arxiv.org/abs/2612.17322v1",
-          "detail": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport package…",
+          "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+          "url": "https://arxiv.org/abs/2612.19031v1",
+          "detail": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not impl…",
           "bits": [
-            "cs.RO",
-            "2026-12-10",
-            "Yulun Zhang 等"
+            "cs.MA",
+            "2026-12-11",
+            "Yining Yuan 等"
+          ]
+        },
+        {
+          "title": "EigenMark : Robust and Undetectable Image Watermarking",
+          "url": "https://arxiv.org/abs/2612.19030v1",
+          "detail": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while sub…",
+          "bits": [
+            "cs.CR",
+            "2026-12-11",
+            "Syamantak Kumar 等"
+          ]
+        },
+        {
+          "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+          "url": "https://arxiv.org/abs/2612.19027v1",
+          "detail": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representation…",
+          "bits": [
+            "cs.CL",
+            "2026-12-11",
+            "Jenny Kunz"
+          ]
+        },
+        {
+          "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+          "url": "https://arxiv.org/abs/2612.19026v1",
+          "detail": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single us…",
+          "bits": [
+            "cs.MA",
+            "2026-12-11",
+            "Dheeraj Vattikonda 等"
           ]
         }
       ]
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
           "detail": "",
           "bits": [
-            "1,179 次点赞",
-            "8,899 次下载"
+            "1,479 次点赞",
+            "12,974 次下载"
           ]
         },
         {
@@ -89,8 +89,17 @@
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
           "detail": "",
           "bits": [
-            "3,074 次点赞",
-            "48,112 次下载"
+            "3,142 次点赞",
+            "54,345 次下载"
+          ]
+        },
+        {
+          "title": "BILGEM-AI/Bilge-9B-base",
+          "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+          "detail": "",
+          "bits": [
+            "437 次点赞",
+            "4,685 次下载"
           ]
         },
         {
@@ -98,8 +107,8 @@
           "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
           "detail": "",
           "bits": [
-            "925 次点赞",
-            "1,617,272 次下载"
+            "1,001 次点赞",
+            "1,922,010 次下载"
           ]
         },
         {
@@ -107,17 +116,8 @@
           "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
           "detail": "",
           "bits": [
-            "1,545 次点赞",
-            "410,785 次下载"
-          ]
-        },
-        {
-          "title": "openbmb/MiniCPM5-15B-A2.5B",
-          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-          "detail": "",
-          "bits": [
-            "1,281 次点赞",
-            "42,273 次下载"
+            "1,622 次点赞",
+            "447,540 次下载"
           ]
         },
         {
@@ -125,8 +125,8 @@
           "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
           "detail": "",
           "bits": [
-            "252 次点赞",
-            "70,978 次下载"
+            "304 次点赞",
+            "101,865 次下载"
           ]
         }
       ]
