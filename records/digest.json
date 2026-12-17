@@ -1,7 +1,7 @@
 {
-  "h1": "12月16日",
+  "h1": "12月17日",
   "year": "2026",
-  "fetched_at": "2026-12-16 04:01",
+  "fetched_at": "2026-12-17 14:53",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-          "url": "https://arxiv.org/abs/2612.22959v1",
-          "detail": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives,…",
-          "bits": [
-            "cs.RO",
-            "2026-12-14",
-            "Wenrui Bao 等"
-          ]
-        },
-        {
-          "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-          "url": "https://arxiv.org/abs/2612.22952v1",
-          "detail": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by f…",
-          "bits": [
-            "cs.CL",
-            "2026-12-14",
-            "Arkan Kautsar 等"
-          ]
-        },
-        {
-          "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-          "url": "https://arxiv.org/abs/2612.22951v1",
-          "detail": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives,…",
+          "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+          "url": "https://arxiv.org/abs/2612.27231v1",
+          "detail": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent…",
           "bits": [
             "cs.CV",
-            "2026-12-14",
-            "Canyu Zhao 等"
+            "2026-12-16",
+            "Shilong Zhang 等"
           ]
         },
         {
-          "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
-          "url": "https://arxiv.org/abs/2612.22939v1",
-          "detail": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradi…",
+          "title": "Sampling a Language Model by Perturbing Its Weights",
+          "url": "https://arxiv.org/abs/2612.27227v1",
+          "detail": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing t…",
+          "bits": [
+            "cs.AI",
+            "2026-12-16",
+            "Akshat Gupta 等"
+          ]
+        },
+        {
+          "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+          "url": "https://arxiv.org/abs/2612.27226v1",
+          "detail": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a r…",
+          "bits": [
+            "cs.RO",
+            "2026-12-16",
+            "Tingyi Yang 等"
+          ]
+        },
+        {
+          "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+          "url": "https://arxiv.org/abs/2612.27214v1",
+          "detail": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that…",
+          "bits": [
+            "cs.LG",
+            "2026-12-16",
+            "Mantas Mazeika 等"
+          ]
+        },
+        {
+          "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+          "url": "https://arxiv.org/abs/2612.27211v1",
+          "detail": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not th…",
+          "bits": [
+            "cs.AI",
+            "2026-12-16",
+            "Ruirong Huang 等"
+          ]
+        },
+        {
+          "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+          "url": "https://arxiv.org/abs/2612.27189v1",
+          "detail": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibr…",
           "bits": [
             "cs.CL",
-            "2026-12-14",
-            "Gabrielle Kaili-May Liu 等"
-          ]
-        },
-        {
-          "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
-          "url": "https://arxiv.org/abs/2612.22935v1",
-          "detail": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, l…",
-          "bits": [
-            "cs.AI",
-            "2026-12-14",
-            "Nengneng Yu 等"
-          ]
-        },
-        {
-          "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
-          "url": "https://arxiv.org/abs/2612.22933v1",
-          "detail": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human…",
-          "bits": [
-            "cs.AI",
-            "2026-12-14",
-            "Haoyan Yang 等"
+            "2026-12-16",
+            "Renjitha Kulavil 等"
           ]
         }
       ]
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
           "detail": "",
           "bits": [
-            "1,557 次点赞",
-            "14,787 次下载"
+            "1,663 次点赞",
+            "16,770 次下载"
           ]
         },
         {
@@ -89,8 +89,35 @@
           "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
           "detail": "",
           "bits": [
-            "528 次点赞",
-            "5,710 次下载"
+            "614 次点赞",
+            "6,670 次下载"
+          ]
+        },
+        {
+          "title": "LoyalAI/loyal-6gb",
+          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+          "detail": "",
+          "bits": [
+            "313 次点赞",
+            "1,856 次下载"
+          ]
+        },
+        {
+          "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "detail": "",
+          "bits": [
+            "378 次点赞",
+            "211,777 次下载"
+          ]
+        },
+        {
+          "title": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+          "detail": "",
+          "bits": [
+            "440 次点赞",
+            "160,942 次下载"
           ]
         },
         {
@@ -98,35 +125,8 @@
           "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
           "detail": "",
           "bits": [
-            "1,108 次点赞",
-            "2,022,576 次下载"
-          ]
-        },
-        {
-          "title": "Amazon-FMR/Ergo",
-          "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "detail": "",
-          "bits": [
-            "3,217 次点赞",
-            "58,692 次下载"
-          ]
-        },
-        {
-          "title": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-          "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-          "detail": "",
-          "bits": [
-            "369 次点赞",
-            "107,592 次下载"
-          ]
-        },
-        {
-          "title": "Nanbeige/Nanbeige4.3-3B-GGUF",
-          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
-          "detail": "",
-          "bits": [
-            "336 次点赞",
-            "150,699 次下载"
+            "1,205 次点赞",
+            "2,134,126 次下载"
           ]
         }
       ]
