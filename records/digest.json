@@ -1,7 +1,7 @@
 {
-  "h1": "12月17日",
+  "h1": "12月18日",
   "year": "2026",
-  "fetched_at": "2026-12-17 14:53",
+  "fetched_at": "2026-12-18 14:16",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-          "url": "https://arxiv.org/abs/2612.27231v1",
-          "detail": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent…",
-          "bits": [
-            "cs.CV",
-            "2026-12-16",
-            "Shilong Zhang 等"
-          ]
-        },
-        {
-          "title": "Sampling a Language Model by Perturbing Its Weights",
-          "url": "https://arxiv.org/abs/2612.27227v1",
-          "detail": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing t…",
-          "bits": [
-            "cs.AI",
-            "2026-12-16",
-            "Akshat Gupta 等"
-          ]
-        },
-        {
-          "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-          "url": "https://arxiv.org/abs/2612.27226v1",
-          "detail": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a r…",
-          "bits": [
-            "cs.RO",
-            "2026-12-16",
-            "Tingyi Yang 等"
-          ]
-        },
-        {
-          "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-          "url": "https://arxiv.org/abs/2612.27214v1",
-          "detail": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that…",
-          "bits": [
-            "cs.LG",
-            "2026-12-16",
-            "Mantas Mazeika 等"
-          ]
-        },
-        {
-          "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-          "url": "https://arxiv.org/abs/2612.27211v1",
-          "detail": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not th…",
-          "bits": [
-            "cs.AI",
-            "2026-12-16",
-            "Ruirong Huang 等"
-          ]
-        },
-        {
-          "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-          "url": "https://arxiv.org/abs/2612.27189v1",
-          "detail": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibr…",
+          "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+          "url": "https://arxiv.org/abs/2612.29450v1",
+          "detail": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embedding…",
           "bits": [
             "cs.CL",
-            "2026-12-16",
-            "Renjitha Kulavil 等"
+            "2026-12-17",
+            "Konstantinos Kalyfommatos 等"
+          ]
+        },
+        {
+          "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+          "url": "https://arxiv.org/abs/2612.29444v1",
+          "detail": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters t…",
+          "bits": [
+            "cs.CV",
+            "2026-12-17",
+            "Umair Nawaz 等"
+          ]
+        },
+        {
+          "title": "Joint Discrete Diffusion",
+          "url": "https://arxiv.org/abs/2612.29437v1",
+          "detail": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drasti…",
+          "bits": [
+            "cs.LG",
+            "2026-12-17",
+            "Andreas Bjerregaard 等"
+          ]
+        },
+        {
+          "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+          "url": "https://arxiv.org/abs/2612.29424v1",
+          "detail": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a…",
+          "bits": [
+            "cs.AI",
+            "2026-12-17",
+            "Qingle Liu 等"
+          ]
+        },
+        {
+          "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+          "url": "https://arxiv.org/abs/2612.29421v1",
+          "detail": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of token…",
+          "bits": [
+            "cs.CV",
+            "2026-12-17",
+            "Tommaso Galliena 等"
+          ]
+        },
+        {
+          "title": "Executable annotations of SAE features",
+          "url": "https://arxiv.org/abs/2612.29416v1",
+          "detail": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evalua…",
+          "bits": [
+            "cs.LG",
+            "2026-12-17",
+            "Aditya N. Singh"
           ]
         }
       ]
@@ -76,12 +76,12 @@
       "note": "Hugging Face 上文本生成模型的趋势列表。",
       "items": [
         {
-          "title": "Nanbeige/Nanbeige4.3-3B",
-          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+          "title": "LoyalAI/loyal-6gb",
+          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "detail": "",
           "bits": [
-            "1,663 次点赞",
-            "16,770 次下载"
+            "437 次点赞",
+            "90,204 次下载"
           ]
         },
         {
@@ -89,17 +89,8 @@
           "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
           "detail": "",
           "bits": [
-            "614 次点赞",
-            "6,670 次下载"
-          ]
-        },
-        {
-          "title": "LoyalAI/loyal-6gb",
-          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-          "detail": "",
-          "bits": [
-            "313 次点赞",
-            "1,856 次下载"
+            "665 次点赞",
+            "7,510 次下载"
           ]
         },
         {
@@ -107,8 +98,17 @@
           "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
           "detail": "",
           "bits": [
-            "378 次点赞",
-            "211,777 次下载"
+            "448 次点赞",
+            "285,698 次下载"
+          ]
+        },
+        {
+          "title": "Nanbeige/Nanbeige4.3-3B",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+          "detail": "",
+          "bits": [
+            "1,704 次点赞",
+            "18,506 次下载"
           ]
         },
         {
@@ -116,17 +116,17 @@
           "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
           "detail": "",
           "bits": [
-            "440 次点赞",
-            "160,942 次下载"
+            "495 次点赞",
+            "269,389 次下载"
           ]
         },
         {
-          "title": "strata-engine/Qwen4-35B-A3B-Strata",
-          "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+          "title": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+          "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
           "detail": "",
           "bits": [
-            "1,205 次点赞",
-            "2,134,126 次下载"
+            "367 次点赞",
+            "185,718 次下载"
           ]
         }
       ]
