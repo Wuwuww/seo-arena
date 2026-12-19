@@ -1,7 +1,7 @@
 {
-  "h1": "12月18日",
+  "h1": "12月19日",
   "year": "2026",
-  "fetched_at": "2026-12-18 14:16",
+  "fetched_at": "2026-12-19 13:56",
   "sections": [
     {
       "id": "papers",
@@ -80,17 +80,8 @@
           "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "detail": "",
           "bits": [
-            "437 次点赞",
-            "90,204 次下载"
-          ]
-        },
-        {
-          "title": "BILGEM-AI/Bilge-9B-base",
-          "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
-          "detail": "",
-          "bits": [
-            "665 次点赞",
-            "7,510 次下载"
+            "510 次点赞",
+            "147,378 次下载"
           ]
         },
         {
@@ -98,17 +89,8 @@
           "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
           "detail": "",
           "bits": [
-            "448 次点赞",
-            "285,698 次下载"
-          ]
-        },
-        {
-          "title": "Nanbeige/Nanbeige4.3-3B",
-          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-          "detail": "",
-          "bits": [
-            "1,704 次点赞",
-            "18,506 次下载"
+            "485 次点赞",
+            "378,110 次下载"
           ]
         },
         {
@@ -116,17 +98,35 @@
           "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
           "detail": "",
           "bits": [
-            "495 次点赞",
-            "269,389 次下载"
+            "548 次点赞",
+            "357,581 次下载"
           ]
         },
         {
-          "title": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
-          "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+          "title": "Nanbeige/Nanbeige4.3-3B",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
           "detail": "",
           "bits": [
-            "367 次点赞",
-            "185,718 次下载"
+            "1,713 次点赞",
+            "19,732 次下载"
+          ]
+        },
+        {
+          "title": "strata-engine/Qwen4-35B-A3B-Strata",
+          "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+          "detail": "",
+          "bits": [
+            "1,259 次点赞",
+            "2,322,089 次下载"
+          ]
+        },
+        {
+          "title": "nvidia/Qwen4-35B-A3B-NVFP4",
+          "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+          "detail": "",
+          "bits": [
+            "260 次点赞",
+            "6,679 次下载"
           ]
         }
       ]
