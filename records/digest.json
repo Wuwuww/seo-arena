@@ -1,7 +1,7 @@
 {
-  "h1": "12月19日",
+  "h1": "12月20日",
   "year": "2026",
-  "fetched_at": "2026-12-19 13:56",
+  "fetched_at": "2026-12-20 13:54",
   "sections": [
     {
       "id": "papers",
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "detail": "",
           "bits": [
-            "510 次点赞",
-            "147,378 次下载"
+            "581 次点赞",
+            "219,511 次下载"
           ]
         },
         {
@@ -89,8 +89,8 @@
           "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
           "detail": "",
           "bits": [
-            "485 次点赞",
-            "378,110 次下载"
+            "544 次点赞",
+            "468,812 次下载"
           ]
         },
         {
@@ -98,26 +98,26 @@
           "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
           "detail": "",
           "bits": [
-            "548 次点赞",
-            "357,581 次下载"
+            "608 次点赞",
+            "446,872 次下载"
           ]
         },
         {
-          "title": "Nanbeige/Nanbeige4.3-3B",
-          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+          "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
           "detail": "",
           "bits": [
-            "1,713 次点赞",
-            "19,732 次下载"
+            "282 次点赞",
+            "1,392 次下载"
           ]
         },
         {
-          "title": "strata-engine/Qwen4-35B-A3B-Strata",
-          "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+          "title": "GeneralReasoning/Relic-Y2K-20B-Chat",
+          "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
           "detail": "",
           "bits": [
-            "1,259 次点赞",
-            "2,322,089 次下载"
+            "270 次点赞",
+            "1,153 次下载"
           ]
         },
         {
@@ -125,8 +125,8 @@
           "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
           "detail": "",
           "bits": [
-            "260 次点赞",
-            "6,679 次下载"
+            "295 次点赞",
+            "9,121 次下载"
           ]
         }
       ]
