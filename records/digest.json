@@ -1,7 +1,7 @@
 {
-  "h1": "12月20日",
+  "h1": "12月21日",
   "year": "2026",
-  "fetched_at": "2026-12-20 13:54",
+  "fetched_at": "2026-12-21 14:55",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-          "url": "https://arxiv.org/abs/2612.29450v1",
-          "detail": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embedding…",
+          "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+          "url": "https://arxiv.org/abs/2612.31345v1",
+          "detail": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-sou…",
           "bits": [
-            "cs.CL",
-            "2026-12-17",
-            "Konstantinos Kalyfommatos 等"
+            "cs.RO",
+            "2026-12-18",
+            "Rui Li 等"
           ]
         },
         {
-          "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-          "url": "https://arxiv.org/abs/2612.29444v1",
-          "detail": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters t…",
-          "bits": [
-            "cs.CV",
-            "2026-12-17",
-            "Umair Nawaz 等"
-          ]
-        },
-        {
-          "title": "Joint Discrete Diffusion",
-          "url": "https://arxiv.org/abs/2612.29437v1",
-          "detail": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drasti…",
+          "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+          "url": "https://arxiv.org/abs/2612.31328v1",
+          "detail": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate r…",
           "bits": [
             "cs.LG",
-            "2026-12-17",
-            "Andreas Bjerregaard 等"
+            "2026-12-18",
+            "Ethan Mendes 等"
           ]
         },
         {
-          "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-          "url": "https://arxiv.org/abs/2612.29424v1",
-          "detail": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a…",
+          "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+          "url": "https://arxiv.org/abs/2612.31313v1",
+          "detail": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Rema…",
           "bits": [
             "cs.AI",
-            "2026-12-17",
-            "Qingle Liu 等"
+            "2026-12-18",
+            "Zirui Yuan 等"
           ]
         },
         {
-          "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-          "url": "https://arxiv.org/abs/2612.29421v1",
-          "detail": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of token…",
+          "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+          "url": "https://arxiv.org/abs/2612.31309v1",
+          "detail": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents i…",
           "bits": [
-            "cs.CV",
-            "2026-12-17",
-            "Tommaso Galliena 等"
+            "cs.AI",
+            "2026-12-18",
+            "Maria-Florina Balcan 等"
           ]
         },
         {
-          "title": "Executable annotations of SAE features",
-          "url": "https://arxiv.org/abs/2612.29416v1",
-          "detail": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evalua…",
+          "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+          "url": "https://arxiv.org/abs/2612.31275v1",
+          "detail": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, a…",
           "bits": [
-            "cs.LG",
-            "2026-12-17",
-            "Aditya N. Singh"
+            "cs.AI",
+            "2026-12-18",
+            "Zhi-Kai Chen 等"
+          ]
+        },
+        {
+          "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+          "url": "https://arxiv.org/abs/2612.31265v1",
+          "detail": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear whe…",
+          "bits": [
+            "cs.AI",
+            "2026-12-18",
+            "Haizhou Shi 等"
           ]
         }
       ]
@@ -80,26 +80,8 @@
           "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "detail": "",
           "bits": [
-            "581 次点赞",
-            "219,511 次下载"
-          ]
-        },
-        {
-          "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-          "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-          "detail": "",
-          "bits": [
-            "544 次点赞",
-            "468,812 次下载"
-          ]
-        },
-        {
-          "title": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-          "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-          "detail": "",
-          "bits": [
-            "608 次点赞",
-            "446,872 次下载"
+            "652 次点赞",
+            "265,439 次下载"
           ]
         },
         {
@@ -107,8 +89,17 @@
           "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
           "detail": "",
           "bits": [
-            "282 次点赞",
-            "1,392 次下载"
+            "517 次点赞",
+            "4,868 次下载"
+          ]
+        },
+        {
+          "title": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+          "detail": "",
+          "bits": [
+            "687 次点赞",
+            "534,671 次下载"
           ]
         },
         {
@@ -116,8 +107,17 @@
           "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
           "detail": "",
           "bits": [
-            "270 次点赞",
-            "1,153 次下载"
+            "333 次点赞",
+            "1,697 次下载"
+          ]
+        },
+        {
+          "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "detail": "",
+          "bits": [
+            "588 次点赞",
+            "599,064 次下载"
           ]
         },
         {
@@ -125,8 +125,8 @@
           "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
           "detail": "",
           "bits": [
-            "295 次点赞",
-            "9,121 次下载"
+            "331 次点赞",
+            "10,551 次下载"
           ]
         }
       ]
