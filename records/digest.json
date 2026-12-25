@@ -1,7 +1,7 @@
 {
-  "h1": "12月24日",
+  "h1": "12月25日",
   "year": "2026",
-  "fetched_at": "2026-12-24 15:03",
+  "fetched_at": "2026-12-25 15:25",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-          "url": "https://arxiv.org/abs/2612.39769v1",
-          "detail": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix di…",
+          "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+          "url": "https://arxiv.org/abs/2612.41455v1",
+          "detail": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. Howeve…",
           "bits": [
-            "cs.AI",
-            "2026-12-23",
-            "Weijie Lyu 等"
+            "cs.CV",
+            "2026-12-24",
+            "Kiymet Akdemir 等"
           ]
         },
         {
-          "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-          "url": "https://arxiv.org/abs/2612.39768v1",
-          "detail": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation wi…",
+          "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+          "url": "https://arxiv.org/abs/2612.41454v1",
+          "detail": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, an…",
           "bits": [
             "cs.RO",
-            "2026-12-23",
-            "Yen-Jen Wang 等"
+            "2026-12-24",
+            "Ying Wu 等"
           ]
         },
         {
-          "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-          "url": "https://arxiv.org/abs/2612.39766v1",
-          "detail": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. I…",
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "url": "https://arxiv.org/abs/2612.41450v1",
+          "detail": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasi…",
           "bits": [
             "cs.CL",
-            "2026-12-23",
+            "2026-12-24",
             "Yuxuan Zhang 等"
           ]
         },
         {
-          "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-          "url": "https://arxiv.org/abs/2612.39754v1",
-          "detail": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who w…",
+          "title": "Strongly Language-Centric Causal World Models",
+          "url": "https://arxiv.org/abs/2612.41447v1",
+          "detail": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's vide…",
           "bits": [
-            "cs.AI",
-            "2026-12-23",
-            "Jihyuk Byun 等"
+            "cs.CV",
+            "2026-12-24",
+            "Shengqu Cai 等"
           ]
         },
         {
-          "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-          "url": "https://arxiv.org/abs/2612.39749v1",
-          "detail": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although t…",
-          "bits": [
-            "physics.chem-ph",
-            "2026-12-23",
-            "Shang Li 等"
-          ]
-        },
-        {
-          "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-          "url": "https://arxiv.org/abs/2612.39744v1",
-          "detail": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint pos…",
+          "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+          "url": "https://arxiv.org/abs/2612.41437v1",
+          "detail": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher…",
           "bits": [
             "cs.RO",
-            "2026-12-23",
-            "Lennart Röstel 等"
+            "2026-12-24",
+            "Zhexuan Xu 等"
+          ]
+        },
+        {
+          "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+          "url": "https://arxiv.org/abs/2612.41435v1",
+          "detail": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the qu…",
+          "bits": [
+            "cs.AI",
+            "2026-12-24",
+            "Guanlin Mo 等"
           ]
         }
       ]
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
           "detail": "",
           "bits": [
-            "956 次点赞",
-            "14,012 次下载"
+            "1,044 次点赞",
+            "16,410 次下载"
           ]
         },
         {
@@ -89,8 +89,8 @@
           "url": "https://huggingface.co/zai-org/GLM-5.4",
           "detail": "",
           "bits": [
-            "649 次点赞",
-            "328 次下载"
+            "808 次点赞",
+            "4,275 次下载"
           ]
         },
         {
@@ -98,8 +98,17 @@
           "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "detail": "",
           "bits": [
-            "903 次点赞",
-            "386,094 次下载"
+            "985 次点赞",
+            "432,159 次下载"
+          ]
+        },
+        {
+          "title": "FermionResearch/Neutrino-2",
+          "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+          "detail": "",
+          "bits": [
+            "332 次点赞",
+            "802 次下载"
           ]
         },
         {
@@ -107,26 +116,17 @@
           "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
           "detail": "",
           "bits": [
-            "493 次点赞",
-            "3,354 次下载"
+            "527 次点赞",
+            "3,951 次下载"
           ]
         },
         {
-          "title": "HuggingFaceSwarms/SmolSwarm-9B",
-          "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+          "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
           "detail": "",
           "bits": [
-            "423 次点赞",
-            "2,471 次下载"
-          ]
-        },
-        {
-          "title": "LoyalAI/Pack-of-Pups",
-          "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
-          "detail": "",
-          "bits": [
-            "311 次点赞",
-            "2,756 次下载"
+            "292 次点赞",
+            "26,381 次下载"
           ]
         }
       ]
