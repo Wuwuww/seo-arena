@@ -1,7 +1,7 @@
 {
-  "h1": "12月25日",
+  "h1": "12月26日",
   "year": "2026",
-  "fetched_at": "2026-12-25 15:25",
+  "fetched_at": "2026-12-26 14:59",
   "sections": [
     {
       "id": "papers",
@@ -76,30 +76,21 @@
       "note": "Hugging Face 上文本生成模型的趋势列表。",
       "items": [
         {
-          "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-          "detail": "",
-          "bits": [
-            "1,044 次点赞",
-            "16,410 次下载"
-          ]
-        },
-        {
           "title": "zai-org/GLM-5.4",
           "url": "https://huggingface.co/zai-org/GLM-5.4",
           "detail": "",
           "bits": [
-            "808 次点赞",
-            "4,275 次下载"
+            "874 次点赞",
+            "9,103 次下载"
           ]
         },
         {
-          "title": "LoyalAI/loyal-6gb",
-          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+          "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
           "detail": "",
           "bits": [
-            "985 次点赞",
-            "432,159 次下载"
+            "1,101 次点赞",
+            "18,818 次下载"
           ]
         },
         {
@@ -107,17 +98,17 @@
           "url": "https://huggingface.co/FermionResearch/Neutrino-2",
           "detail": "",
           "bits": [
-            "332 次点赞",
-            "802 次下载"
+            "450 次点赞",
+            "5,666 次下载"
           ]
         },
         {
-          "title": "GeneralReasoning/Relic-Y2K-20B-Chat",
-          "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+          "title": "LoyalAI/loyal-6gb",
+          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "detail": "",
           "bits": [
-            "527 次点赞",
-            "3,951 次下载"
+            "1,031 次点赞",
+            "467,677 次下载"
           ]
         },
         {
@@ -125,8 +116,17 @@
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
           "detail": "",
           "bits": [
-            "292 次点赞",
-            "26,381 次下载"
+            "334 次点赞",
+            "58,433 次下载"
+          ]
+        },
+        {
+          "title": "Sauers/daughter-eim1",
+          "url": "https://huggingface.co/Sauers/daughter-eim1",
+          "detail": "",
+          "bits": [
+            "193 次点赞",
+            "1,562 次下载"
           ]
         }
       ]
