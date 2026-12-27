@@ -1,7 +1,7 @@
 {
-  "h1": "12月26日",
+  "h1": "12月27日",
   "year": "2026",
-  "fetched_at": "2026-12-26 14:59",
+  "fetched_at": "2026-12-27 14:52",
   "sections": [
     {
       "id": "papers",
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/zai-org/GLM-5.4",
           "detail": "",
           "bits": [
-            "874 次点赞",
-            "9,103 次下载"
+            "984 次点赞",
+            "11,852 次下载"
           ]
         },
         {
@@ -89,8 +89,8 @@
           "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
           "detail": "",
           "bits": [
-            "1,101 次点赞",
-            "18,818 次下载"
+            "1,168 次点赞",
+            "20,602 次下载"
           ]
         },
         {
@@ -98,8 +98,8 @@
           "url": "https://huggingface.co/FermionResearch/Neutrino-2",
           "detail": "",
           "bits": [
-            "450 次点赞",
-            "5,666 次下载"
+            "558 次点赞",
+            "8,989 次下载"
           ]
         },
         {
@@ -107,8 +107,8 @@
           "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "detail": "",
           "bits": [
-            "1,031 次点赞",
-            "467,677 次下载"
+            "1,100 次点赞",
+            "501,616 次下载"
           ]
         },
         {
@@ -116,8 +116,8 @@
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
           "detail": "",
           "bits": [
-            "334 次点赞",
-            "58,433 次下载"
+            "411 次点赞",
+            "83,656 次下载"
           ]
         },
         {
@@ -125,8 +125,8 @@
           "url": "https://huggingface.co/Sauers/daughter-eim1",
           "detail": "",
           "bits": [
-            "193 次点赞",
-            "1,562 次下载"
+            "235 次点赞",
+            "2,374 次下载"
           ]
         }
       ]
