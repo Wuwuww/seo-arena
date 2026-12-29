@@ -1,7 +1,7 @@
 {
-  "h1": "12月28日",
+  "h1": "12月29日",
   "year": "2026",
-  "fetched_at": "2026-12-28 15:45",
+  "fetched_at": "2026-12-29 15:54",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-          "url": "https://arxiv.org/abs/2612.41455v1",
-          "detail": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. Howeve…",
+          "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
+          "url": "https://arxiv.org/abs/2612.44684v1",
+          "detail": "Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling…",
           "bits": [
-            "cs.CV",
-            "2026-12-24",
-            "Kiymet Akdemir 等"
+            "cs.NI",
+            "2026-12-28",
+            "Raoul Raftopoulos 等"
           ]
         },
         {
-          "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-          "url": "https://arxiv.org/abs/2612.41454v1",
-          "detail": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, an…",
+          "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
+          "url": "https://arxiv.org/abs/2612.44678v1",
+          "detail": "Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges…",
           "bits": [
-            "cs.RO",
-            "2026-12-24",
-            "Ying Wu 等"
+            "eess.SP",
+            "2026-12-28",
+            "Bruno De Filippo 等"
           ]
         },
         {
-          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-          "url": "https://arxiv.org/abs/2612.41450v1",
-          "detail": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasi…",
+          "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+          "url": "https://arxiv.org/abs/2612.44674v1",
+          "detail": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a strati…",
           "bits": [
-            "cs.CL",
-            "2026-12-24",
-            "Yuxuan Zhang 等"
+            "cs.LG",
+            "2026-12-28",
+            "Georgios Syllas 等"
           ]
         },
         {
-          "title": "Strongly Language-Centric Causal World Models",
-          "url": "https://arxiv.org/abs/2612.41447v1",
-          "detail": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's vide…",
-          "bits": [
-            "cs.CV",
-            "2026-12-24",
-            "Shengqu Cai 等"
-          ]
-        },
-        {
-          "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-          "url": "https://arxiv.org/abs/2612.41437v1",
-          "detail": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher…",
-          "bits": [
-            "cs.RO",
-            "2026-12-24",
-            "Zhexuan Xu 等"
-          ]
-        },
-        {
-          "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-          "url": "https://arxiv.org/abs/2612.41435v1",
-          "detail": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the qu…",
+          "title": "ModuleFit: Preserving Module Composition in Model Merge",
+          "url": "https://arxiv.org/abs/2612.44671v1",
+          "detail": "Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts t…",
           "bits": [
             "cs.AI",
-            "2026-12-24",
-            "Guanlin Mo 等"
+            "2026-12-28",
+            "Ziheng Peng 等"
+          ]
+        },
+        {
+          "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
+          "url": "https://arxiv.org/abs/2612.44651v1",
+          "detail": "Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are differ…",
+          "bits": [
+            "cs.CV",
+            "2026-12-28",
+            "Jiaqing Xie 等"
+          ]
+        },
+        {
+          "title": "From Predictive Information to Intervention Value in Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2612.44650v1",
+          "detail": "If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal…",
+          "bits": [
+            "cs.CL",
+            "2026-12-28",
+            "Lilian Xu 等"
           ]
         }
       ]
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/zai-org/GLM-5.4",
           "detail": "",
           "bits": [
-            "1,105 次点赞",
-            "14,124 次下载"
+            "1,252 次点赞",
+            "16,497 次下载"
           ]
         },
         {
@@ -89,17 +89,8 @@
           "url": "https://huggingface.co/FermionResearch/Neutrino-2",
           "detail": "",
           "bits": [
-            "650 次点赞",
-            "12,050 次下载"
-          ]
-        },
-        {
-          "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-          "detail": "",
-          "bits": [
-            "1,238 次点赞",
-            "22,136 次下载"
+            "751 次点赞",
+            "14,797 次下载"
           ]
         },
         {
@@ -107,8 +98,17 @@
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
           "detail": "",
           "bits": [
-            "478 次点赞",
-            "122,439 次下载"
+            "563 次点赞",
+            "148,800 次下载"
+          ]
+        },
+        {
+          "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "detail": "",
+          "bits": [
+            "1,310 次点赞",
+            "23,742 次下载"
           ]
         },
         {
@@ -116,8 +116,8 @@
           "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "detail": "",
           "bits": [
-            "1,148 次点赞",
-            "535,811 次下载"
+            "1,208 次点赞",
+            "568,514 次下载"
           ]
         },
         {
@@ -125,8 +125,8 @@
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
           "detail": "",
           "bits": [
-            "330 次点赞",
-            "7,023 次下载"
+            "389 次点赞",
+            "8,549 次下载"
           ]
         }
       ]
