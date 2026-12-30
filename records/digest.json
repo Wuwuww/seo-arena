@@ -1,7 +1,7 @@
 {
-  "h1": "12月29日",
+  "h1": "12月30日",
   "year": "2026",
-  "fetched_at": "2026-12-29 15:54",
+  "fetched_at": "2026-12-30 15:38",
   "sections": [
     {
       "id": "papers",
@@ -9,63 +9,63 @@
       "note": "arXiv 最新提交，分类 cs.CL 和 cs.AI。",
       "items": [
         {
-          "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
-          "url": "https://arxiv.org/abs/2612.44684v1",
-          "detail": "Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling…",
-          "bits": [
-            "cs.NI",
-            "2026-12-28",
-            "Raoul Raftopoulos 等"
-          ]
-        },
-        {
-          "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
-          "url": "https://arxiv.org/abs/2612.44678v1",
-          "detail": "Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges…",
-          "bits": [
-            "eess.SP",
-            "2026-12-28",
-            "Bruno De Filippo 等"
-          ]
-        },
-        {
-          "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
-          "url": "https://arxiv.org/abs/2612.44674v1",
-          "detail": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a strati…",
+          "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+          "url": "https://arxiv.org/abs/2612.47187v1",
+          "detail": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available…",
           "bits": [
             "cs.LG",
-            "2026-12-28",
-            "Georgios Syllas 等"
+            "2026-12-29",
+            "Yuxuan Wu 等"
           ]
         },
         {
-          "title": "ModuleFit: Preserving Module Composition in Model Merge",
-          "url": "https://arxiv.org/abs/2612.44671v1",
-          "detail": "Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts t…",
+          "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+          "url": "https://arxiv.org/abs/2612.47170v1",
+          "detail": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A ran…",
+          "bits": [
+            "cs.RO",
+            "2026-12-29",
+            "Dongda Li 等"
+          ]
+        },
+        {
+          "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+          "url": "https://arxiv.org/abs/2612.47164v1",
+          "detail": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-…",
+          "bits": [
+            "cs.RO",
+            "2026-12-29",
+            "Suhwan Choi 等"
+          ]
+        },
+        {
+          "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+          "url": "https://arxiv.org/abs/2612.47157v1",
+          "detail": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deploymen…",
+          "bits": [
+            "cs.LG",
+            "2026-12-29",
+            "Deepti Gupta 等"
+          ]
+        },
+        {
+          "title": "Trojan Workers in Decentralized LLM Inference",
+          "url": "https://arxiv.org/abs/2612.47153v1",
+          "detail": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a cent…",
+          "bits": [
+            "cs.LG",
+            "2026-12-29",
+            "Niccolò Ronchetti"
+          ]
+        },
+        {
+          "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+          "url": "https://arxiv.org/abs/2612.47147v1",
+          "detail": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D…",
           "bits": [
             "cs.AI",
-            "2026-12-28",
-            "Ziheng Peng 等"
-          ]
-        },
-        {
-          "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
-          "url": "https://arxiv.org/abs/2612.44651v1",
-          "detail": "Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are differ…",
-          "bits": [
-            "cs.CV",
-            "2026-12-28",
-            "Jiaqing Xie 等"
-          ]
-        },
-        {
-          "title": "From Predictive Information to Intervention Value in Time Series Foundation Models",
-          "url": "https://arxiv.org/abs/2612.44650v1",
-          "detail": "If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal…",
-          "bits": [
-            "cs.CL",
-            "2026-12-28",
-            "Lilian Xu 等"
+            "2026-12-29",
+            "Siyuan Ma 等"
           ]
         }
       ]
@@ -80,8 +80,8 @@
           "url": "https://huggingface.co/zai-org/GLM-5.4",
           "detail": "",
           "bits": [
-            "1,252 次点赞",
-            "16,497 次下载"
+            "1,360 次点赞",
+            "19,682 次下载"
           ]
         },
         {
@@ -89,8 +89,8 @@
           "url": "https://huggingface.co/FermionResearch/Neutrino-2",
           "detail": "",
           "bits": [
-            "751 次点赞",
-            "14,797 次下载"
+            "1,041 次点赞",
+            "17,366 次下载"
           ]
         },
         {
@@ -98,8 +98,8 @@
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
           "detail": "",
           "bits": [
-            "563 次点赞",
-            "148,800 次下载"
+            "643 次点赞",
+            "173,946 次下载"
           ]
         },
         {
@@ -107,8 +107,8 @@
           "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
           "detail": "",
           "bits": [
-            "1,310 次点赞",
-            "23,742 次下载"
+            "1,347 次点赞",
+            "25,566 次下载"
           ]
         },
         {
@@ -116,17 +116,17 @@
           "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "detail": "",
           "bits": [
-            "1,208 次点赞",
-            "568,514 次下载"
+            "1,257 次点赞",
+            "589,574 次下载"
           ]
         },
         {
-          "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "title": "Sauers/daughter-eim1",
+          "url": "https://huggingface.co/Sauers/daughter-eim1",
           "detail": "",
           "bits": [
-            "389 次点赞",
-            "8,549 次下载"
+            "374 次点赞",
+            "4,128 次下载"
           ]
         }
       ]
